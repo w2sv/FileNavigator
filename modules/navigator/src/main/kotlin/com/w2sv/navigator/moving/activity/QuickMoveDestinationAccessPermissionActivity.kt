@@ -101,7 +101,7 @@ internal class QuickMoveDestinationAccessPermissionActivity : LoggingComponentAc
                                     lifecycleScope.launch {
                                         requestFlagRepository
                                             .showQuickMovePermissionQueryExplanation
-                                            .save(true)
+                                            .save(false)
                                     }
                                     launchDestinationPicker()
                                 }
